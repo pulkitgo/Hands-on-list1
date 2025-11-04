@@ -1,0 +1,2 @@
+Run by parent.
+Child process write this.

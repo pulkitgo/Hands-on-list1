@@ -1,0 +1,13 @@
+Inode-6947038
+#of HardLinks-1
+User ID-1000
+Group ID-1000
+Size-0
+Bloak size-4096
+#of Blocks-0
+time of last access-Sun Sep  7 19:42:29 2025
+
+time of last modification-Sun Sep  7 19:42:38 2025
+
+time of last change-Sun Sep  7 19:42:38 2025
+
